@@ -4,8 +4,8 @@
   --background-deep: #0c1320;
   --surface: #1c2739;
   --text: #f8fafc;
-  --text-muted: #94a3b8;
-  --text-dim: #64748b;
+  --text-muted: #aab8ca;
+  --text-dim: #8494a9;
   --error: #ff9a90;
   --line: #334155;
   --line-soft: rgba(148, 163, 184, 0.16);
@@ -255,7 +255,7 @@
   gap: 12px;
   margin-top: 47px;
   color: var(--text-dim);
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .footnote-line {
@@ -524,9 +524,9 @@
 .problem-card li {
   display: flex;
   gap: 10px;
-  color: var(--text-muted);
-  font-size: 12px;
-  line-height: 1.7;
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.8;
   word-break: keep-all;
 }
 
@@ -608,7 +608,7 @@
 .feature-card p {
   margin: 0;
   color: var(--text);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.9;
   word-break: keep-all;
 }
@@ -621,7 +621,7 @@
   max-width: 570px;
   margin: 17px 0 0;
   color: var(--text-muted);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.8;
   word-break: keep-all;
 }
@@ -631,8 +631,8 @@
   align-items: center;
   gap: 8px;
   margin: -20px 0 23px;
-  color: var(--text-dim);
-  font-size: 10px;
+  color: var(--text-muted);
+  font-size: 12px;
 }
 
 .demo-note span {
@@ -1070,7 +1070,7 @@
 .project-description {
   margin-top: 8px;
   color: var(--text);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.7;
   word-break: keep-all;
 }
@@ -1087,7 +1087,7 @@
   border: 1px solid var(--line);
   border-radius: 4px;
   color: var(--text);
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .progress-meta {
@@ -1095,7 +1095,7 @@
   justify-content: space-between;
   margin-top: 17px;
   color: var(--text-muted);
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .progress-meta span:last-child {
@@ -1125,7 +1125,7 @@
   border-radius: 4px;
   background: var(--primary-soft);
   color: var(--primary);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 650;
 }
 
@@ -1147,9 +1147,8 @@
 }
 
 .step-number {
-  color: var(--text-dim);
-  font-size: 9px;
-  letter-spacing: 1px;
+  color: var(--text-muted);
+  font-size: 12px;
 }
 
 .step-marker {
@@ -1179,8 +1178,8 @@
 .process-step p {
   max-width: 520px;
   margin: 0;
-  color: var(--text-muted);
-  font-size: 11px;
+  color: var(--text);
+  font-size: 14px;
   line-height: 1.8;
   word-break: keep-all;
 }
@@ -1204,7 +1203,7 @@
   gap: 20px;
   padding: 21px 2px;
   color: var(--text);
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 600;
   cursor: pointer;
   list-style: none;
@@ -1230,7 +1229,7 @@
   max-width: 900px;
   margin: -2px 40px 22px 2px;
   color: var(--text-muted);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.8;
   word-break: keep-all;
 }
@@ -1320,7 +1319,7 @@
   max-width: 555px;
   margin: 14px 0 24px;
   color: var(--text-muted);
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.8;
   word-break: keep-all;
 }
@@ -1333,7 +1332,7 @@
 
 .waitlist-form > label {
   color: var(--text);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
 }
 
@@ -1353,7 +1352,7 @@
   background: var(--background);
   color: var(--text);
   font: inherit;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .waitlist-form input::placeholder {
@@ -1375,7 +1374,7 @@
 .signup-copy > .waitlist-feedback,
 .signup-copy > .waitlist-count {
   margin: 10px 0 0;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.6;
 }
 
@@ -1400,8 +1399,8 @@
 .signup-copy small {
   display: block;
   margin-top: 15px;
-  color: var(--text-dim);
-  font-size: 10px;
+  color: var(--text-muted);
+  font-size: 12px;
   line-height: 1.7;
 }
 
@@ -1419,8 +1418,8 @@
 
 .footer-brand p {
   margin: 10px 0 0;
-  color: var(--text-dim);
-  font-size: 10px;
+  color: var(--text-muted);
+  font-size: 11px;
 }
 
 .footer-links {
@@ -1429,13 +1428,13 @@
 }
 
 .footer-links a {
-  font-size: 10px;
+  font-size: 11px;
 }
 
 .copyright {
   justify-self: end;
   color: var(--text-dim);
-  font-size: 9px;
+  font-size: 11px;
 }
 
 .modal-backdrop {
@@ -1710,7 +1709,7 @@
     min-height: 35px;
     padding: 0 10px;
     gap: 7px;
-    font-size: 10px;
+    font-size: 11px;
   }
 
   .hero-section {
@@ -1738,7 +1737,7 @@
 
   .hero-description {
     margin-top: 17px;
-    font-size: 13px;
+    font-size: 14px;
   }
 
   .hero-actions {
@@ -1750,12 +1749,12 @@
     min-height: 44px;
     gap: 12px;
     padding-inline: 15px;
-    font-size: 11px;
+    font-size: 12px;
   }
 
   .hero-footnote {
     margin-top: 24px;
-    font-size: 10px;
+    font-size: 11px;
   }
 
   .hero-art {
@@ -1825,7 +1824,7 @@
   }
 
   .problem-card li {
-    font-size: 11px;
+    font-size: 13px;
   }
 
   .problem-takeaway {
@@ -1862,17 +1861,17 @@
 
   .feature-card p {
     max-width: 430px;
-    font-size: 13px;
+    font-size: 14px;
   }
 
   .section-description {
     margin-top: 12px;
-    font-size: 12px;
+    font-size: 13px;
   }
 
   .demo-note {
     margin-top: -9px;
-    font-size: 9px;
+    font-size: 12px;
   }
 
   .project-grid {
@@ -1895,7 +1894,7 @@
   }
 
   .step-number {
-    font-size: 8px;
+    font-size: 11px;
   }
 
   .step-marker {
@@ -1910,7 +1909,7 @@
   .process-step p {
     grid-column: 3;
     margin-top: -3px;
-    font-size: 10px;
+    font-size: 13px;
   }
 
   .signup-inner {
@@ -1960,7 +1959,7 @@
   }
 
   .signup-copy > .waitlist-description {
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .footer-inner {
