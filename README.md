@@ -1,16 +1,19 @@
-# React + Vite
+# NextDraft
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+중단된 프로젝트를 AI로 분석하고 새로운 창작자에게 연결하는 프로젝트 인계 플랫폼의 랜딩 페이지입니다. 프로젝트 카드는 서비스 소개를 위한 예시이며, 카드 선택 시 상세 정보를 확인할 수 있습니다. 사전 신청 폼과 서버 연동은 포함하지 않습니다.
 
-Currently, two official plugins are available:
+## 개발
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```sh
+npm install
+npm run dev
+```
 
-## React Compiler
+## 빌드 및 확인
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```sh
+npm run build
+npm run preview
+```
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+정적 리소스 경로는 상대 경로로 빌드되어 GitHub Pages 프로젝트 페이지 배포를 지원합니다.
